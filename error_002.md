@@ -1,4 +1,9 @@
-# error_002: Some mandatory utilities are missing
+## error_002: Some mandatory utilities are missing
+# debian
 * screen -> apt install screen
 * gettext -> apt install gettext 
 * make -> apt install make
+# alpine
+* screen -> apk add screen
+* gettext -> apk add gettext 
+* make -> apk add make
